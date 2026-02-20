@@ -4,6 +4,7 @@
   "exclude": ["node_modules", "dist"],
   "compilerOptions": {
     "outDir": "dist/tsc",
+    "target": "ES2023",
     "rewriteRelativeImportExtensions": true,
     "rootDir": "src",
     "jsx": "react-jsx",

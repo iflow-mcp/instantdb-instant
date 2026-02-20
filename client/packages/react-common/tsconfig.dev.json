@@ -2,7 +2,7 @@
   "extends": "./tsconfig.json",
   "compilerOptions": {
     "module": "es2022",
-    "target": "es2022",
+    "target": "es2023",
     "moduleResolution": "bundler",
 
     "outDir": "./dist/esm",

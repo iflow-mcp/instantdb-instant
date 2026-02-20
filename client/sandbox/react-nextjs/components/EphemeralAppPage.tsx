@@ -95,6 +95,7 @@ export async function provisionEphemeralApp<
       schema: schema,
       useDateObjects,
       devtool: false,
+      verbose: false,
     });
     onCreateApp(db);
   }
